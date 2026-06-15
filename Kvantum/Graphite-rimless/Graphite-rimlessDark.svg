@@ -5,7 +5,7 @@
    version="1"
    id="svg1810"
    sodipodi:docname="Graphite-rimlessDark.svg"
-   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -20,11 +20,11 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      showgrid="false"
-     inkscape:zoom="1.0000001"
-     inkscape:cx="-5.4999995"
-     inkscape:cy="495.99995"
-     inkscape:window-width="1368"
-     inkscape:window-height="689"
+     inkscape:zoom="2.0000002"
+     inkscape:cx="301.74997"
+     inkscape:cy="678.74993"
+     inkscape:window-width="2548"
+     inkscape:window-height="1392"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -36,7 +36,12 @@
      inkscape:deskcolor="#525252">
     <inkscape:grid
        type="xygrid"
-       id="grid51489" />
+       id="grid51489"
+       originx="0"
+       originy="0"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
   </sodipodi:namedview>
   <defs
      id="defs24">
@@ -2686,7 +2691,7 @@
        cy="416"
        r="6"
        id="circle29777"
-       style="stroke-width:1.2;fill:#2c2c2c;fill-opacity:1" />
+       style="stroke-width:1.2;fill:#121212;fill-opacity:1" />
   </g>
   <g
      id="slidercursor-tickless-pressed"
@@ -2715,7 +2720,7 @@
        cy="416"
        r="5"
        id="circle46204"
-       style="fill:#2c2c2c;fill-opacity:1;stroke-width:1" />
+       style="fill:#121212;fill-opacity:1;stroke-width:1" />
   </g>
   <g
      id="slidercursor-tickless-focused"
@@ -2744,7 +2749,7 @@
        cy="416"
        r="6"
        id="circle755"
-       style="fill:#2c2c2c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
   </g>
   <g
      id="slidercursor-normal"
@@ -2763,7 +2768,7 @@
     <path
        d="m 335,438 -3.4079,-3.4767 c -0.94165,-0.97333 -2.2378,-1.5231 -3.5921,-1.5234 -2.7614,0 -5,2.2386 -5,5 0,2.7614 2.2386,5 5,5 1.3405,-0.002 2.6242,-0.54194 3.5628,-1.499 0.004,-0.002 0.009,-0.004 0.013,-0.007 z"
        id="path53561"
-       style="fill:#2c2c2c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
   </g>
   <g
      id="slider-normal-right"
@@ -3265,7 +3270,7 @@
      y="912.5"
      width="30"
      height="30"
-     style="fill:#2c2c2c;fill-opacity:1" />
+     style="fill:#121212;fill-opacity:1" />
   <g
      transform="translate(2.5027073,-257.5)"
      id="g997">
@@ -3408,7 +3413,7 @@
      y="912.5"
      width="30"
      height="30"
-     style="fill:#2c2c2c;fill-opacity:1" />
+     style="fill:#121212;fill-opacity:1" />
   <g
      id="common-normal-top"
      transform="translate(-372,536.96735)">
@@ -3627,14 +3632,14 @@
   <path
      id="menu-normal"
      d="m118 481h48v48h-48z"
-     style="fill:#3c3c3c;fill-opacity:1" />
+     style="fill:#121212;fill-opacity:1" />
   <g
      id="menu-normal-topleft"
      transform="matrix(1.6667,0,0,1.6667,-85.774575,-693.60683)">
     <path
        d="m 122.26,698.75 c -3.3229,10e-4 -5.9977,2.6768 -5.9977,6 h 6 z"
        id="path1079"
-       style="fill:#3c3c3c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
   </g>
   <g
      id="menu-normal-top"
@@ -3642,7 +3647,7 @@
     <path
        d="m116.26 703.75h6v48h-6z"
        id="path1082"
-       style="fill:#3c3c3c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
   </g>
   <g
      id="menu-shadow-top"
@@ -3654,7 +3659,7 @@
       <path
          d="m 190,245.02 h 50 v 17.4427 h -50 z"
          id="path1100"
-         style="fill:#3c3c3c;stroke-width:0.998847" />
+         style="fill:#121212;stroke-width:0.998847;fill-opacity:1" />
     </g>
     <g
        id="shadow-top"
@@ -3718,7 +3723,7 @@
     <path
        d="m 20.999,480.0003 a 10,10 0 0 1 10,-10 v 10 z"
        id="path1128"
-       style="fill:#3c3c3c" />
+       style="fill:#121212;fill-opacity:1" />
   </g>
   <path
      id="menuitem-normal-top"
@@ -3759,11 +3764,11 @@
   <path
      id="window-normal"
      d="m380 814.26h30v30h-30z"
-     style="fill:#2c2c2c;fill-opacity:1" />
+     style="fill:#121212;fill-opacity:1" />
   <path
      id="window-normal-inactive"
      d="m412 814.26h30v30h-30z"
-     style="fill:#2c2c2c" />
+     style="fill:#121212;fill-opacity:1" />
   <rect
      id="menubar-normal"
      x="307.53"
@@ -3771,7 +3776,7 @@
      width="20"
      height="20"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-left"
      transform="rotate(90)"
@@ -3780,7 +3785,7 @@
      width="20"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-topleft"
      transform="rotate(90)"
@@ -3789,7 +3794,7 @@
      width="5"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-top"
      x="307.53"
@@ -3797,7 +3802,7 @@
      width="20"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-right"
      transform="rotate(90)"
@@ -3806,7 +3811,7 @@
      width="20"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-topright"
      transform="rotate(90)"
@@ -3815,7 +3820,7 @@
      width="5"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <g
      id="menubar-normal-bottomleft"
      transform="translate(2.5269 -237.73)">
@@ -3827,7 +3832,7 @@
        opacity=".35"
        stroke-width="2"
        id="rect1157"
-       style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+       style="fill:#121212;fill-opacity:1;opacity:1" />
     <g
        transform="matrix(.25 0 0 1 223.75 0)"
        id="g1161">
@@ -3848,7 +3853,7 @@
        opacity=".35"
        stroke-width="2"
        id="rect1164"
-       style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+       style="fill:#121212;fill-opacity:1;opacity:1" />
     <g
        transform="matrix(.25 0 0 1 248.75 0)"
        fill="#b6b6b6"
@@ -3870,7 +3875,7 @@
        opacity=".35"
        stroke-width="2"
        id="rect1171"
-       style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+       style="fill:#121212;fill-opacity:1;opacity:1" />
     <rect
        x="305"
        y="618"
@@ -3886,7 +3891,7 @@
      width="20"
      height="20"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-inactive-left"
      transform="rotate(90)"
@@ -3895,7 +3900,7 @@
      width="20"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-inactive-topleft"
      transform="rotate(90)"
@@ -3904,7 +3909,7 @@
      width="5"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-inactive-top"
      x="342.53"
@@ -3912,7 +3917,7 @@
      width="20"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-inactive-right"
      transform="rotate(90)"
@@ -3921,7 +3926,7 @@
      width="20"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <rect
      id="menubar-normal-inactive-topright"
      transform="rotate(90)"
@@ -3930,7 +3935,7 @@
      width="5"
      height="5"
      opacity=".35"
-     style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+     style="fill:#121212;fill-opacity:1;opacity:1" />
   <g
      id="menubar-normal-inactive-bottomleft"
      transform="translate(37.527 -237.73)">
@@ -3942,7 +3947,7 @@
        opacity=".35"
        stroke-width="2"
        id="rect1182"
-       style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+       style="fill:#121212;fill-opacity:1;opacity:1" />
     <g
        transform="matrix(.25 0 0 1 223.75 0)"
        id="g1186">
@@ -3963,7 +3968,7 @@
        opacity=".35"
        stroke-width="2"
        id="rect1189"
-       style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+       style="fill:#121212;fill-opacity:1;opacity:1" />
     <g
        transform="matrix(.25 0 0 1 248.75 0)"
        fill="#b6b6b6"
@@ -3985,7 +3990,7 @@
        opacity=".35"
        stroke-width="2"
        id="rect1196"
-       style="fill:#2c2c2c;fill-opacity:1;opacity:1" />
+       style="fill:#121212;fill-opacity:1;opacity:1" />
     <rect
        x="305"
        y="618"
@@ -5559,14 +5564,14 @@
   <path
      id="tabframe-normal"
      d="m 274.99996,479.99997 h 48.00001 v 48 h -48.00001 z"
-     style="fill:#2c2c2c;fill-opacity:1" />
+     style="fill:#121212;fill-opacity:1" />
   <g
      id="tabframe-normal-topleft"
      transform="matrix(1.6667,0,0,1.6667,71.225402,-694.60684)">
     <path
        d="m 122.26023,699.35012 c -2.99055,9e-4 -5.39781,2.40906 -5.39781,5.39988 h 5.39988 z"
        id="path1079-9"
-       style="fill:#2c2c2c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
     <path
        id="path66441-2"
        style="fill:#ffffff;fill-opacity:1;opacity:0.12"
@@ -5579,7 +5584,7 @@
     <path
        d="m 116.85967,703.75 h 5.39989 v 48 h -5.39989 z"
        id="path1082-2"
-       style="fill:#2c2c2c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
     <path
        d="m 116.26,703.75 h 0.59999 v 48 H 116.26 Z"
        id="path66626-8"
@@ -5648,7 +5653,7 @@
     <path
        d="m 397,310.0001 -3.4079,-3.4767 C 392.65045,305.55007 391.3543,305.0003 390,305 c -2.7614,0 -5,2.2386 -5,5 0,2.7614 2.2386,5 5,5 1.3405,-0.002 2.6242,-0.54194 3.5628,-1.499 0.004,-0.002 0.009,-0.004 0.013,-0.007 z"
        id="path64499"
-       style="fill:#2c2c2c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
   </g>
   <g
      id="slidercursor-pressed"
@@ -5666,7 +5671,7 @@
     <path
        d="m 395.8,310.00008 -2.72632,-2.78136 C 392.32036,306.44006 391.28344,306.00024 390.2,306 c -2.20912,0 -4,1.79088 -4,4 0,2.20912 1.79088,4 4,4 1.0724,-0.002 2.09936,-0.43355 2.85024,-1.1992 0.003,-0.002 0.007,-0.003 0.0104,-0.006 z"
        id="path64792"
-       style="fill:#2c2c2c;fill-opacity:1;stroke-width:0.8" />
+       style="fill:#121212;fill-opacity:1;stroke-width:0.8" />
   </g>
   <g
      id="slidercursor-tickless-disabled"
@@ -5689,7 +5694,7 @@
        cy="416"
        r="6"
        id="circle64884"
-       style="fill:#2c2c2c;fill-opacity:1;stroke-width:1.2" />
+       style="fill:#121212;fill-opacity:1;stroke-width:1.2" />
   </g>
   <g
      id="slidercursor-disabled"
@@ -5708,7 +5713,7 @@
     <path
        d="m 335,438 -3.4079,-3.4767 c -0.94165,-0.97333 -2.2378,-1.5231 -3.5921,-1.5234 -2.7614,0 -5,2.2386 -5,5 0,2.7614 2.2386,5 5,5 1.3405,-0.002 2.6242,-0.54194 3.5628,-1.499 0.004,-0.002 0.009,-0.004 0.013,-0.007 z"
        id="path64892"
-       style="fill:#2c2c2c;fill-opacity:1" />
+       style="fill:#121212;fill-opacity:1" />
   </g>
   <g
      id="arrow-menu-disabled"
